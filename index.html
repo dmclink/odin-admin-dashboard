@@ -8,8 +8,200 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="body">
+  <div class="sidebar">
+    <div class="sidebar__title">
+      <div class="sidebar__title-icon"></div>
+      <div class="sidebar__title-text">Dashboard</div>
+    </div>
+    <nav>
+      <ul class="nav__group">
+        <li class="nav__item">
+          <div class="nav__icon"></div>
+          <div class="nav__text">Home</div>
+        </li>
+        <li class="nav__item">
+          <div class="nav__icon"></div>
+          <div class="nav__text">Profile</div>
+        </li>
+        <li class="nav__item">
+          <div class="nav__icon"></div>
+          <div class="nav__text">Messages</div>
+        </li>
+        <li class="nav__item">
+          <div class="nav__icon"></div>
+          <div class="nav__text">History</div>
+        </li>
+        <li class="nav__item">
+          <div class="nav__icon"></div>
+          <div class="nav__text">Tasks</div>
+        </li>
+        <li class="nav__item">
+          <div class="nav__icon"></div>
+          <div class="nav__text">Communities</div>
+        </li>
+        <ul class="nav__group">
+          <li class="nav__item">
+            <div class="nav__icon"></div>
+            <div class="nav__text">Settings</div>
+          </li>
+          <li class="nav__item">
+            <div class="nav__icon"></div>
+            <div class="nav__text">Support</div>
+          </li>
+          <li class="nav__item">
+            <div class="nav__icon"></div>
+            <div class="nav__text">Privacy</div>
+          </li>
+        </ul>
+      </ul>
+    </nav>
+  </div>
 
+  <header class="header">
+    <div class="header__top-bar">
+      <div class="header__search">
+        <div class="header__search-icon"></div>
+        <input type="search" name="search" id="search">
+      </div>
+      <div class="header__profile">
+        <div class="header__notif-icon"></div>
+        <!-- TODO: add source -->
+        <img src="" class="header__pfp pfp">
+        <div class="header__short-name">Daniel McLaughlin</div>
+      </div>
+    </div>
+
+    <div class="header__bottom-bar">
+      <div class="header__welcome">
+        <!-- TODO: add source -->
+        <img src="" class="header__pfp-lg">
+        <div class="header__greeting">
+          <p class="header__hi">Hi there,</p>
+          <h1 class="header__name">Daniel McLaughlin (@dmclink)</h1>
+        </div>
+      </div>
+
+      <div class="header__controls">
+        <button class="header__btn">New</button>
+        <button class="header__btn">Upload</button>
+        <button class="header__btn">Share</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="projects">
+      <h2>Your Projects</h2>
+      <div class="projects__card">
+        <h3>Super Cool Project</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit non magni quo itaque id nemo impedit aperiam
+          dolore obcaecati ut autem vitae consectetur, laboriosam necessitatibus animi cumque exercitationem omnis
+          eaque.</p>
+        <div class="icons">
+          <a href=""><span class="projects__icon"></span></a><a href=""><span class="projects__icon"></span></a><a
+            href=""><span class="projects__icon"></span></a>
+        </div>
+      </div>
+      <div class="projects__card">
+        <h3>Less Cool Project</h3>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Excepturi officiis est dolore quia cupiditate
+          tempore provident illum temporibus. Voluptate sunt natus ipsum labore doloribus enim odio omnis eveniet
+          molestiae ut?</p>
+        <div class="icons">
+          <a href=""><span class="projects__icon"></span></a><a href=""><span class="projects__icon"></span></a><a
+            href=""><span class="projects__icon"></span></a>
+        </div>
+      </div>
+      <div class="projects__card">
+        <h3>Impossible App</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Labore, quia blanditiis ipsa eaque error veritatis
+          veniam doloremque laboriosam in odit explicabo velit expedita quibusdam nam molestiae recusandae tempore, at
+          exercitationem?</p>
+        <div class="icons">
+          <a href=""><span class="projects__icon"></span></a><a href=""><span class="projects__icon"></span></a><a
+            href=""><span class="projects__icon"></span></a>
+        </div>
+      </div>
+      <div class="projects__card">
+        <h3>Easy Peasy App</h3>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Saepe et exercitationem cupiditate doloribus id
+          quibusdam, voluptatum repellendus accusantium libero numquam iusto dicta reiciendis culpa? Suscipit recusandae
+          quo fugit illo similique!</p>
+        <div class="icons">
+          <a href=""><span class="projects__icon"></span></a><a href=""><span class="projects__icon"></span></a><a
+            href=""><span class="projects__icon"></span></a>
+        </div>
+      </div>
+      <div class="projects__card">
+        <h3>Ad Blocker</h3>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus delectus nobis placeat mollitia
+          reiciendis, quae hic nostrum officiis totam? Ipsa soluta veniam doloremque quia in consectetur nulla totam
+          officia expedita.</p>
+        <div class="icons">
+          <a href=""><span class="projects__icon"></span></a><a href=""><span class="projects__icon"></span></a><a
+            href=""><span class="projects__icon"></span></a>
+        </div>
+      </div>
+      <div class="projects__card">
+        <h3>Money Maker</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus at quasi dolores voluptatibus repudiandae,
+          nam sapiente consectetur, commodi odio quia, aspernatur voluptates a quibusdam amet mollitia iusto veritatis
+          error cumque?</p>
+        <div class="icons">
+          <a href=""><span class="projects__icon"></span></a><a href=""><span class="projects__icon"></span></a><a
+            href=""><span class="projects__icon"></span></a>
+        </div>
+      </div>
+    </div>
+    <div class="announcements">
+      <h2>Announcements</h2>
+      <div class="announcements__cards">
+        <div class="announcement__card">
+          <h3>Site Maintenance</h3>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit quis odio temporibus laborum optio
+            possimus cumque laudantium ipsa ad adipisci ducimus, suscipit in soluta veniam! Quaerat eaque consectetur
+            voluptate corrupti?</p>
+        </div>
+        <div class="announcement__card">
+          <h3>Community Share Day</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi possimus aspernatur molestias cum dicta
+            ratione corporis? Cupiditate incidunt, animi molestiae pariatur omnis eum tenetur? Unde impedit eveniet
+            perspiciatis doloremque vel.</p>
+        </div>
+        <div class="announcement__card">
+          <h3>Updated Privacy Policy</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error non numquam ipsa fugit beatae quibusdam eius
+            nemo, in provident porro, quos placeat eaque at illo qui nulla aut praesentium. Sunt?</p>
+        </div>
+      </div>
+    </div>
+    <div class="trending">
+      <h2>Trending</h2>
+      <div class="trending__cards">
+        <div class="trending__card">
+          <img src="" alt="" class="pfp">
+          <h3>@tegan</h3>
+          <p>World Peace Builder</p>
+        </div>
+        <div class="trending__card">
+          <img src="" alt="" class="pfp">
+          <h3>@morgan</h3>
+          <p>Super Cool Project</p>
+        </div>
+        <div class="trending__card">
+          <img src="" alt="" class="pfp">
+          <h3>@kendall</h3>
+          <p>Life Changing App</p>
+        </div>
+        <div class="trending__card">
+          <img src="" alt="" class="pfp">
+          <h3>@alex</h3>
+          <p>No Traffic Maker</p>
+        </div>
+      </div>
+    </div>
+  </main>
 </body>
 
 </html>

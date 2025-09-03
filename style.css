@@ -348,7 +348,7 @@ summary {
   background-color: var(--col-p-dk);
   border-radius: 10px;
   box-shadow: var(--card-shadow);
-  padding: 2rem;
+  padding: 1.5rem;
   display: flex;
   flex-flow: column;
 
@@ -359,11 +359,50 @@ summary {
 }
 
 .announcement__card {
-  /* max-height: 10rem; */
-  /* line-clamp: 5;
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 5;
-  overflow: hidden; */
   padding: 0.7rem 0;
+}
+
+/* MARK: TRENDING */
+.trending {
+  display: grid;
+  gap: 1rem;
+}
+
+.trending__cards {
+  background-color: var(--col-p-dk);
+  border-radius: 10px;
+  padding: 1.5rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.trending__card {
+  cursor: pointer;
+  display: grid;
+  grid-template-areas: 'pfp name' 'pfp title';
+  grid-template-columns: auto 1fr;
+  gap: 0 1rem;
+  position: relative;
+  z-index: 1;
+
+  &:hover::after {
+    content: '';
+    left: -1.5rem;
+    right: -1.5rem;
+    top: -0.2rem;
+    bottom: -0.2rem;
+    z-index: -1;
+    position: absolute;
+    background-color: var(--col-p);
+  }
+
+  img {
+    grid-area: pfp;
+  }
+  h3 {
+    grid-area: name;
+  }
+  p {
+    grid-area: title;
+  }
 }

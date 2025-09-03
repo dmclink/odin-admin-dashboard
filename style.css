@@ -123,6 +123,7 @@ summary {
   --col-p-dk: #222228;
   --col-p-lt: #444450;
   --col-s: rgb(239, 239, 239);
+  --card-shadow: 3px 3px 5px 0 rgba(51, 51, 51, 0.664);
 }
 
 /* MARK: GENERAL */
@@ -308,6 +309,7 @@ summary {
   justify-content: space-between;
   border-radius: var(--radius);
   position: relative;
+  box-shadow: var(--card-shadow);
 
   &::after {
     content: '';
@@ -321,10 +323,47 @@ summary {
     );
     /* z-index: -1; */
   }
+
+  & p {
+    margin-bottom: 0.5rem;
+  }
 }
 
 .projects__icons {
   display: flex;
   justify-content: end;
   gap: 1.5rem;
+}
+
+/* MARK: ANNOUNCEMENTS */
+.announcements {
+  display: grid;
+  grid-template-rows: min-content;
+  gap: 1rem;
+}
+
+.announcements__cards {
+  --gap: 0.7rem;
+
+  background-color: var(--col-p-dk);
+  border-radius: 10px;
+  box-shadow: var(--card-shadow);
+  padding: 2rem;
+  display: flex;
+  flex-flow: column;
+
+  /* put separators between each card */
+  & .announcement__card:not(:last-of-type) {
+    border-bottom: 1px solid var(--col-p);
+  }
+}
+
+.announcement__card {
+  /* max-height: 10rem; */
+  /* line-clamp: 5;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  overflow: hidden; */
+  padding: 0.7rem 0;
 }

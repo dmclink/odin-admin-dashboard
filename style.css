@@ -169,10 +169,6 @@ summary {
   z-index: 1;
 }
 
-.nav__group > *:last-child {
-  margin-bottom: 2rem;
-}
-
 .sidebar svg {
   justify-self: center;
 }
@@ -185,17 +181,23 @@ summary {
   margin-bottom: 2.5rem;
 }
 
+.nav,
+.nav__item {
+  display: contents;
+}
+
 .nav__group {
   display: grid;
   grid-template-columns: subgrid;
   grid-column: span 2;
   margin-bottom: 1.5rem;
   row-gap: 0.5rem;
+  align-items: center;
 }
 
-.nav,
-.nav__item {
-  display: contents;
+.nav__item a:any-link {
+  text-decoration: none;
+  color: var(--col-s);
 }
 
 .sidebar__title-icon {
@@ -345,6 +347,7 @@ summary {
 .announcements__cards {
   --gap: 0.7rem;
 
+  font-size: 0.7rem;
   background-color: var(--col-p-dk);
   border-radius: 10px;
   box-shadow: var(--card-shadow);
@@ -365,6 +368,7 @@ summary {
 /* MARK: TRENDING */
 .trending {
   display: grid;
+  grid-template-rows: min-content;
   gap: 1rem;
 }
 
